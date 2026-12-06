@@ -41,7 +41,7 @@
 		<spotbugs-maven-plugin.version>4.10.5.0</spotbugs-maven-plugin.version>
 		<maven-jxr-plugin.version>3.6.0</maven-jxr-plugin.version>
 		<sonar-maven-plugin.version>5.8.0.7211</sonar-maven-plugin.version>
-		<jib-maven-plugin.version>3.5.2</jib-maven-plugin.version>
+		<jib-maven-plugin.version>3.5.3</jib-maven-plugin.version>
 
 		<!-- Ziel-Image für Jib (in der CI per -Djib.to.image überschrieben) -->
 		<jib.image>ghcr.io/lars-gentsch-thb/ccdo-vl4-code-quality</jib.image>
