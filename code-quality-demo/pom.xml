@@ -37,7 +37,7 @@
 		<!-- Checkstyle 13.3+ braucht Java 21 zur Laufzeit -->
 		<checkstyle.version>14.4.0</checkstyle.version>
 		<maven-pmd-plugin.version>3.28.0</maven-pmd-plugin.version>
-		<pmd.version>7.29.0</pmd.version>
+		<pmd.version>7.30.0</pmd.version>
 		<spotbugs-maven-plugin.version>4.10.5.0</spotbugs-maven-plugin.version>
 		<maven-jxr-plugin.version>3.6.0</maven-jxr-plugin.version>
 		<sonar-maven-plugin.version>5.8.0.7211</sonar-maven-plugin.version>
